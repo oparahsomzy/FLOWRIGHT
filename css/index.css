@@ -1,0 +1,928 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 150px;
+    background-color: black;
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+nav h4{
+    font-size: x-large;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style-type: none;
+}
+nav a.home{
+    outline:rgb(200, 237, 99) ;
+    border-bottom: 1px solid  rgb(200, 237, 99);
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav button{
+    font-size: medium;
+    padding: 18px 43px;
+    border-radius: 10px;
+    background-color: rgb(200, 237, 99);
+    cursor: pointer;
+}
+.bodycontent{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 120px 150px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../img/backgroundimg.webp) fixed; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: end; */
+    color: white;
+}
+.bodycontent h1{
+    font-size: 5rem;
+    /* opacity: 0.2; */
+}
+.bodycontent p{
+    font-size: larger;
+    color: white;
+    opacity: 0.7;
+}
+.bodycontent button{
+    font-size: medium;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(200, 237, 99);
+}
+.content4{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.content4 h4{
+    font-size: x-large;
+    font-weight: 700;
+}
+.content4 p{
+    font-size: 16px;
+    font-weight: 550;
+}
+.firstcontent4 img{
+    width: 3.5rem;
+}
+.secondcontent4 img{
+    width: 3.5rem;
+}
+.thirdcontent4 img{
+    width: 3.5rem;
+}
+.firstcontent4{
+    background-color: black;
+    padding: 25px 20px;
+    border-radius: 10px;
+}
+.secondcontent4{
+    background-color: black;
+    padding: 25px 35px;
+    border-radius: 10px;
+}
+.thirdcontent4{
+    background-color: black;
+    padding: 37px 43px;
+    border-radius: 10px;
+}
+.bodycontent2{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 100px 150px;
+    background-color: rgb(26, 24, 24);
+    color: white;
+}
+.about{
+    font-family: sans-serif;
+    color: rgb(179, 235, 96);
+    font-weight: 500;
+}
+.info{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+.leftside{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.display h1{
+    font-size: 50px;
+}
+.imagestack{
+    position: relative;
+    width: 600px;
+    height: 500px;
+}
+.img1{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    position: absolute;
+    top: 70px;
+    left: 40px;
+    /* z-index: 999; */
+}
+.img2{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    position: absolute;
+    top: 175px;
+    left: 280px;
+}
+.underabout{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 100;
+    color: rgb(143, 143, 140);
+}
+.bodycontent2 ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 35px;
+    font-size: large;
+    font-weight: 400;
+}
+.read button{
+    padding: 15px 40px;
+    font-size: medium;
+    font-weight: 600;
+    background-color: transparent;
+    color:  rgb(179, 235, 96);
+    border: 1.5px solid  rgb(179, 235, 96);
+    border-radius: 10px;
+}
+.bodycontent3{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 100px 150px;
+    background-color: #2f2f2f;
+    color: white;
+}
+.bodycontent3 h1{
+    font-size: 3.5rem;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+.topper{
+    display: flex;
+    flex-direction: column;
+}
+.top button{
+    padding: 16px 48px;
+    background-color: transparent;
+    font-family: sans-serif;
+    font-size: medium;
+    font-weight: 600;
+    color:  rgb(179, 235, 96);
+    border: 1.5px solid  rgb(179, 235, 96);
+    border-radius: 10px;
+}
+.boxed{
+    background-color: rgb(56, 54, 54);
+    flex: 1;
+    height: 260px;
+    padding: 28px 24px;
+    border-radius: 10px;
+}
+.boxed p{
+    color: rgb(183, 178, 178);
+}
+.green{
+    background-color: rgb(197, 240, 70);
+    flex: 1;
+    color: rgb(34, 33, 33);
+    /* width: 450px; */
+    height: 260px;
+    padding: 28px 24px;
+    border-radius: 10px;
+}
+.green h4{
+    font-size: 20px;
+    font-weight: 800;
+}
+.boxed1{
+    background-color: rgb(56, 54, 54);
+    flex: 1;
+    /* width: 450px; */
+    height: 260px;
+    padding: 28px 24px;
+    border-radius: 10px;
+}
+.boxed1 p{
+    color: rgb(184, 177, 177);
+}
+.content4 img{
+    width: 3rem;
+}
+.allmidbottom{
+    display: flex;
+    flex-direction: column;
+    /* gap: 180px; */
+    /* padding: 180px 150px; */
+    background-color: black;
+}
+.midbottom1{
+    display: flex;
+    /* justify-content: space-between; */
+    flex-direction: column;
+    gap: 30px;
+    padding: 80px 150px;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    color:rgb(197, 240, 70) ;
+}
+.center p{
+    font-size: large;
+}
+.center2 h1{
+    font-size: 3.5rem;
+}
+.center2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.overall{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.numbers{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: 800;
+    padding-left: 120px;
+    padding-right: 120px;
+    color:rgb(197, 240, 70) ;
+    
+}
+.undernumbers{
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    padding-left: 100px;
+    padding-right: 100px;
+    color: gray;
+}
+.midbottom2{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 70px 150px;
+    color: white;
+}
+.topper h1{
+    font-size: 3.5rem;
+}
+.greenn{
+    background-color: rgb(197, 240, 70);
+    color: rgb(42, 41, 41);
+    width: 400px;
+    height: 260px;
+    padding: 28px 26px;
+    border-radius: 10px;
+}
+.boxedd{
+    background-color: rgb(56, 54, 54);
+    width: 400px;
+    height: 260px;
+    padding: 28px 26px;
+    border-radius: 10px;
+}
+.boxedd p{
+    color: rgb(183, 178, 178);
+}
+.boxedd1{
+    background-color: rgb(56, 54, 54);
+    width: 400px;
+    height: 260px;
+    padding: 28px 26px;
+    border-radius: 10px;
+}
+.boxedd1 p{
+    color: rgb(183, 180, 180);
+}
+.midbottom2 img{
+    border-radius: 10px;
+}
+.our{
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+    color: gray;
+}
+.process{
+    color: white;
+}
+.alltabular{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.tabular{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.num{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    height: 240px;
+    padding: 28px 26px;
+    background-color:  rgb(56, 54, 54);
+    border-radius: 10px;
+}
+.num h2{
+    font-size: 1.8rem;
+}
+.first{
+    color: rgb(197, 240, 70);
+}
+.paragraph{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: 550;
+    color: gray;
+}
+.subbottom{
+    background-color: #2f2f2f;
+}
+.numb{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    height: 240px;
+    padding: 28px 26px;
+    background-color:  rgb(56, 54, 54);
+    color: white;
+    border-radius: 10px;
+}
+.clients{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.numb p{
+    font-size: 20px;
+    font-weight: 500;
+}
+.numb h6{
+    font-size: medium;
+    font-weight: 500;
+    color: rgb(156, 153, 153);
+}
+.numb img{
+    width: 50px;
+}
+.clientpics{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.clientid{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.bfrbottom1{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 150px;
+    background-color: black;
+    color: white;
+}
+.bottomfaq{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.faq{
+    color:rgb(197, 240, 70) ;
+}
+.everything{
+    font-size: 25px;
+}
+.pads1{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.pads2{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 40px 50px;
+    height: 190px;
+    background-color:  rgb(56, 54, 54);
+    border-radius: 12px;
+}
+.une{
+    font-size: 28px ;
+}
+.deux{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 17px;
+    font-weight: 550;
+    color:rgb(183, 178, 178) ;
+}
+.close{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 80px 150px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../img/backgroundimg.webp) fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.close1{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.need{
+    font-size: x-large;
+}
+.contact{
+    font-size: large;
+}
+.today button{
+    font-size: 15px;
+    font-weight: 600;
+    padding: 13px 60px;
+    background-color: rgb(200, 237, 99);
+    border-radius: 7px;
+    border: none;
+}
+.bottom{
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 80px 150px;
+    background-color: black;
+    color: white;
+}
+.bottom1{
+    display: flex;
+    justify-content: space-between;
+}
+.company{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.company h5{
+    font-size: large;
+}
+.company p{
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(156, 153, 153);
+}
+.line{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.rely{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.company input{
+    font-size: 15px;
+    padding: 15px 60px;
+    background-color: rgb(56, 54, 54);
+    border: none;
+    border-radius: 8px;
+}
+.company button{
+    font-size: medium;
+    font-weight: 600;
+    /* padding: 20px 20px; */
+    width: 120px;
+    height: 50px;
+    background-color:rgb(200, 237, 99);
+    border: none;
+    border-radius: 7px;
+}
+.flo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 40px;
+}
+.flow h1{
+    font-size: 3rem;
+}
+.copy h6{
+    font-size: 15px ;
+    color:rgb(156, 153, 153) ;
+}
+.icon{
+    display: flex;
+    gap: 15px;
+    font-size: 25px;
+    color: rgb(156, 153, 153) ;
+}
+
+
+/* PSEUDO ELEMENT  */
+nav button:hover{
+    background-color: red;
+    scale: 1.1;
+    color: white;
+}
+nav a:hover{
+    text-decoration: underline rgb(200, 237, 99);
+    /* outline:rgb(200, 237, 99) ; */
+    /* border-bottom: 1px solid  rgb(200, 237, 99); */
+}
+/* .display h1:first-child{
+    color: blue;
+} */
+.display h1:last-child{
+    color: darkviolet;
+}
+.display h1:nth-child(1){
+    color: hotpink;
+}
+nav a.home:hover{
+    text-decoration: none;
+}
+
+
+
+/* mediaquery */
+@media (max-width:375px)  {
+    nav{
+        padding: 5px;
+        width: 100%;
+        background-color: rgba(199, 221, 166, 0.457);
+        /* overflow: hidden; */
+    }
+    nav h4{
+        font-size: 10px;
+    }
+    nav ul{
+        display: flex;
+        gap: 0.4rem;
+        font-size: 0.8rem;
+    }
+    nav button{
+        font-size: 0.7rem;
+        padding: 10px;
+    }
+    .bodycontent{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 3rem 2rem;
+    }
+    .bodycontent h1{
+        font-size: 1.7rem;
+    }
+    .bodycontent p{
+        font-size: 0.5rem;
+    }
+    .bodycontent button{
+        font-size: 0.7rem;
+        padding: 8px;
+        border-radius: 5px;
+    }
+    .content4{
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .content4 h4{
+        font-size: 0.5rem;
+        font-weight: 700;
+    }
+    .content4 p{
+        font-size: 0.4rem;
+        font-weight: 550;
+    }
+    .firstcontent4 img{
+        width: 1.5rem;
+    }
+    .secondcontent4 img{
+        width: 1.5rem;
+    }
+    .thirdcontent4 img{
+        width: 1.5rem;
+    }
+    .firstcontent4{
+        padding: 8px 20px;
+        /* width: 6rem;
+        height: 4rem; */
+    }
+    .secondcontent4{
+        padding: 10px 30px;
+        /* width: 6rem;
+        height: 4rem; */
+    }
+    .thirdcontent4{
+        padding: 10px 30px;
+        /* width: 6rem;
+        height: 4rem; */
+    }
+    .bodycontent2{
+        display: flex;
+        gap: 2px;
+        padding: 1rem 2rem;
+    }
+    .about{
+        font-size: 0.4rem;
+        font-weight: 200;
+    }
+    .info{
+        display: flex;
+        /* gap: 10px; */
+        /* align-items: center; */
+    }
+    .display h1{
+    font-size: 0.5rem;
+    }
+    /* .display h1:nth-child(3) {
+        font-size: 0.6rem;
+    }
+    .display h1:nth-child(4) {
+        font-size: 0.6rem;
+    } */
+    .underabout{
+        gap: 8px;
+        font-size: 0.5rem;
+        font-weight: 100;
+    }
+    .imagestack{
+        position: relative;
+        height: 400px;
+    }
+    .img1{
+        width: 6rem;
+        height: 6rem;
+        object-fit: cover;
+        border-radius: 15px;
+        position: absolute;
+        top: 20px;
+        left: 58px;
+        /* z-index: 999; */
+    }
+    .img2{
+        width: 6rem;
+        height: 6rem;
+        object-fit: cover;
+        border-radius: 15px;
+        position: absolute;
+        top: 60px;
+        left: 140px;
+    }
+    .bodycontent2 ul{
+        padding-left: 15px;
+        font-size: 15px;
+        font-weight: 200;
+    }
+    .read button{
+        padding:10px 20px;
+        font-size: 0.5rem;
+        font-weight: 600;
+    }
+    .bodycontent3{
+        padding: 3rem 1rem;
+    }
+    .bodycontent3 h1{
+        font-size: 1rem;
+    }
+    .top{
+        display: flex;
+        gap: 10px;
+    }
+    .top button{
+        padding: 10px 20px;
+        font-size: 0.5rem;
+        border-radius: 8px;
+    }
+    .boxed{
+        flex: 1;
+        height: 190px;
+        padding: 18px 14px;
+    }
+    .green{
+        flex: 1;
+        height: 190px;
+        padding: 18px 14px;
+    }
+    .boxed1{
+        flex: 1;
+        height: 190px;
+        padding: 18px 14px;
+    }
+    .midbottom1{
+        padding: 1rem 0.7rem;
+    }
+    .center p{
+        font-size: 0.8rem;
+    }
+    .center2 h1{
+        font-size: 1.5rem;
+    }
+    .numbers{
+        display: flex;
+        /* justify-content: space-between; */
+        gap: 3rem;
+        font-size: 0.7rem;
+        font-weight: 800;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .undernumbers{
+        display: flex;
+        gap: 3rem;
+        font-size: 0.8rem;
+        padding-left: 7px;
+        /* padding-right: 10px; */
+    }
+    .undernumbers h6:last-child{
+        padding-left: 40px;
+    }
+    .undernumbers h6:nth-child(2) {
+        padding-left: 50px;
+    }
+    .midbottom2{
+        padding: 2rem 1rem;
+    }
+    .about{
+        font-size: 0.7rem;
+    }
+    .topper h1{
+        font-size: 1rem;
+    }
+    .greenn{
+        width: 500px;
+        height: 190px;
+        padding: 18px 16px;
+    }
+    .boxedd{
+        width: 500px;
+        height: 190px;
+        padding: 18px 16px;
+    }
+    .boxedd1{
+        width: 500px;
+        height: 190px;
+        padding: 18px 16px;
+    }
+    .our{
+        font-size: 0.6rem;
+    }
+    .num{
+        width: 100px;
+        height: 140px;
+        padding: 12px 10px;
+    }
+    .num h2{
+        font-size: 0.8rem;
+    }
+    .paragraph{
+        display: flex;
+        flex-direction: wrap;
+        gap: 0.1rem;
+        font-size: 0.4rem;
+    }
+    .subbottom{
+        padding: 1rem 0.6rem;
+    }
+    .tabular{
+        display: flex;
+        gap: 8px;
+    }
+    .numb{
+        width: 400px;
+        height: 140px;
+        padding: 12px 10px;
+    }
+    .numb p{
+        font-size: 7px;
+        font-weight: 500;
+    }
+    .numb h6{
+        font-size: 5px;
+    }
+    .numb img{
+        width: 20px;
+    }
+    .clients{
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+    }
+    .bfrbottom1{
+        padding: 1rem 0.4rem;
+    }
+    .everything{
+        font-size: 0.7rem;
+    }
+    .pads2{
+        padding: 10px 20px;
+        height: 150px;
+        width: 110px;
+    }
+    .une{
+        font-size: 0.7rem;
+    }
+    .deux{
+        font-size: 0.4rem;
+    }
+    .close{
+        padding: 1rem 0.5rem;
+    }
+    .need{
+        font-size: 0.6rem;
+    }
+    .contact{
+        font-size: 0.5rem;
+    }
+    .today button{
+        font-size: 0.7rem;
+        padding: 10px 20px;
+    }
+    .bottom{
+        padding: 1rem 0.3rem;
+    }
+    .company h5{
+        font-size: 0.6rem;
+    }
+    .company p{
+        font-size: 0.4rem;
+    }
+    .icon{
+        font-size: 0.5rem;
+    }
+    .company input{
+        font-size: 0.5rem;
+        padding: 10px 20px;
+        height: 25px;
+        width: 110px;
+    }
+    .company button{
+        font-size: 0.6rem;
+        padding: 7px 20px;
+        height: 30px;
+        width: 90px;
+    }
+    .flo{
+        padding: 1rem 0.5rem;
+    }
+    .flow h1{
+        font-size: 1.3rem;
+    }
+    .copy h6{
+        font-size: 0.5rem;
+    }
+}
